@@ -53,6 +53,6 @@ Análise exploratória, tratamento, manipulação e automação de dados.
 
 ## 🌎 Conecte-se comigo
 
-💼 LinkedIn: [https://www.linkedin.com/in/diego-neves-analistadedados/]
+💼 LinkedIn: [https://www.linkedin.com/in/diegoneves-analistadedados/]
 
 📧 E-mail: [nevesdiego92@gmail.com]
